@@ -1,0 +1,27 @@
+[tool.poetry]
+name = "text-analysis"
+version = "0.1.0"
+description = ""
+authors = ["Taisuke Minami <tmnm13009@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "~3.12"
+mecab-python3 = "^1.0.12"
+fugashi = "^1.5.2"
+janome = "^0.5.0"
+sudachipy = "^0.6.10"
+unidic = "^1.1.0"
+numpy = "^2.3.5"
+pandas = "^2.3.3"
+scikit-learn = "^1.8.0"
+gensim = "^4.4.0"
+unidic-lite = "^1.0.8"
+tabulate = "^0.9.0"
+transformers = "^4.57.3"
+torch = "^2.9.1"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
